@@ -372,30 +372,55 @@ table,
  * Scrollbars
  **/
 
+
 ::-webkit-scrollbar {
-  background-color: white;
+  background-color: #ffffff;
   width: 11px;
   overflow: auto
 	-webkit-overflow-scrolling: touch;
-	padding-right: 10px;
 }
 
 ::-webkit-scrollbar-thumb:vertical {
-  background: #c0bfbc;
-  border-left: 6px solid white;
-  border-right: 1px solid white;
-  border-top: 2px solid white;
-  border-bottom: 2px solid white;
-  border-radius: 20px 11px 11px 20px;
-  min-height: 30px;
+  background: #cbcbca;
+  border-left: 4px solid #ffffff;
+  border-right: 4px solid #ffffff;
+  min-height: 50px;
+  border-radius: 5px;
 }
 
 ::-webkit-scrollbar-thumb:vertical:hover {
-  background: #c0bfbc;
-  border: 2px solid white;
+  background: #4c4c4c;
+  border: 2px solid #ffffff;
   border-radius: 19px;
-} 
+}
 
 ::-webkit-scrollbar-thumb:vertical:active {
+  background: #0080ff;
+}
+
+
+
+::-webkit-scrollbar:horizontal {
+  background-color: #ffffff;
+  height: 11px;
+  overflow: auto
+	-webkit-overflow-scrolling: touch;
+}
+
+::-webkit-scrollbar-thumb:horizontal {
+  background-color: #cbcbca;
+  border-top: 4px solid #ffffff;
+  border-bottom: 4px solid #ffffff;
+  min-width: 50px;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:horizontal:hover {
+  background: #4c4c4c;
+  border: 2px solid #ffffff;
+  border-radius: 19px;
+}
+
+::-webkit-scrollbar-thumb:horizontal:active {
   background: #0080ff;
 }

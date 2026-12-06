@@ -3,7 +3,7 @@
 /*                 ~ giải ngố                 */
 /* ========================================== */
 
- 
+
 
 /* GLOBAL */
 
@@ -88,48 +88,84 @@ QWidget {
 }
 
 
-/* Scrollbar */
+QMainWindow::separator {
+    background: transparent;
+    border: none;
+}
+
+
+/* Fond de toute la barre des onglets */
+QTabBar {
+    background-color: transparent;
+    border: 0;
+}
+
+
+
+
+/**
+ * Scrollbars
+ **/
+
+/* Scrollbar verticale */
 QScrollBar:vertical {
     background-color: #2e2e32;
-    width: 7px;
-    margin: 0px;
+    width: 11px;
     border: none;
 }
 
+QScrollBar::handle:vertical {
+    background-color: #4c4c4c;
+    border-left: 4px solid #2e2e32;
+    border-right: 4px solid #2e2e32;
+    border-top: 2px solid #2e2e32;
+    border-bottom: 2px solid #2e2e32;
+    min-height: 50px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #cbcbca;
+    border: 2px solid #2e2e32;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical:pressed {
+    background-color: #0080ff;
+    border: 2px solid #2e2e32;
+    border-radius: 5px;
+}
+
+
+/* Scrollbar horizontale */
 QScrollBar:horizontal {
     background-color: #2e2e32;
-    height: 7px;
-    margin: 0px;
+    height: 11px;
     border: none;
 }
 
-QScrollBar::handle:vertical,
 QScrollBar::handle:horizontal {
-    background-color: #565657;
-    border: 2px solid transparent;
+    background-color: #4c4c4c;
+    border-top: 4px solid #2e2e32;
+    border-bottom: 4px solid #2e2e32;
+    border-left: 2px solid #2e2e32;
+    border-right: 2px solid #2e2e32;
+    min-width: 50px;
     border-radius: 5px;
-    background-clip: content;
-    min-height: 40px;
-    min-width: 40px;
 }
 
-QScrollBar::handle:hover {
+QScrollBar::handle:horizontal:hover {
     background-color: #cbcbca;
-    border: 0px solid transparent;
-    border-radius: 3px;
+    border: 2px solid #2e2e32;
+    border-radius: 5px;
 }
 
-QScrollBar::handle:pressed {
-    background-color: #3584e4;
-    border: 0px solid transparent;
-    border-radius: 3px;
+QScrollBar::handle:horizontal:pressed {
+    background-color: #0080ff;
+    border: 2px solid #2e2e32;
+    border-radius: 5px;
 }
 
-/* Fond autour de la poignée */
-QScrollBar::add-page,
-QScrollBar::sub-page {
-    background: transparent;
-}
 
 /* Suppression des flèches */
 QScrollBar::add-line,
@@ -137,13 +173,17 @@ QScrollBar::sub-line {
     width: 0px;
     height: 0px;
     border: none;
-    background: transparent;
 }
 
-/* Désactivation */
-QScrollBar::handle:disabled {
-    background: transparent;
+/* Suppression des zones de défilement */
+QScrollBar::add-page,
+QScrollBar::sub-page {
+    background: none;
 }
+
+
+
+
 
 
 
@@ -162,7 +202,6 @@ QPushButton {
     min-width: 20px;
     min-height: 20px;
     border-radius: 12px;
-    font-weight: 600;
 }
 
 QPushButton:hover {
@@ -321,6 +360,7 @@ QComboBox QAbstractItemView {
 
 QComboBox::item {
     padding: 6px;
+    height: 22px;
     border-radius: 5px;
 }
 
@@ -745,3 +785,4 @@ QTabWidget::pane {
     border: 1px solid #353535;
     border-radius: 5px;
 }
+

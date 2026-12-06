@@ -94,56 +94,82 @@ QWidget {
 
 /* SCROLLBAR */
 
+/* Vertical scrollbar */
+
 QScrollBar:vertical {
-    background-color: #F6F5F4;
-    width: 7px;
-    margin: 0px;
+    background-color: #ffffff;
+    width: 11px;
     border: none;
 }
+
+QScrollBar::handle:vertical {
+    background-color: #a0a0a0;
+    border-left: 4px solid #ffffff;
+    border-right: 4px solid #ffffff;
+    border-top: 2px solid #ffffff;
+    border-bottom: 2px solid #ffffff;
+    min-height: 50px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #4c4c4c;
+    border: 2px solid #ffffff;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical:pressed {
+    background-color: #3584e4;
+    border: 2px solid #ffffff;
+    border-radius: 5px;
+}
+
+
+/* Horizontal scrollbar */
 
 QScrollBar:horizontal {
-    background-color: #F6F5F4;
-    height: 7px;
-    margin: 0px;
+    background-color: #ffffff;
+    height: 11px;
     border: none;
 }
 
-QScrollBar::handle:vertical,
 QScrollBar::handle:horizontal {
-    background-color: #C7C6C5;
-    border: 2px solid transparent;
+    background-color: #a0a0a0;
+    border-top: 4px solid #ffffff;
+    border-bottom: 4px solid #ffffff;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #ffffff;
+    min-width: 50px;
     border-radius: 5px;
-    background-clip: content;
-    min-height: 40px;
-    min-width: 40px;
 }
 
-QScrollBar::handle:hover {
-    background-color: #92918F;
-    border: 0px solid transparent;
-    border-radius: 3px;
+QScrollBar::handle:horizontal:hover {
+    background-color: #4c4c4c;
+    border: 2px solid #ffffff;
+    border-radius: 5px;
 }
 
-QScrollBar::handle:pressed {
-    background-color: #3584E4;
-    border: 0px solid transparent;
-    border-radius: 3px;
+QScrollBar::handle:horizontal:pressed {
+    background-color: #3584e4;
+    border: 2px solid #ffffff;
+    border-radius: 5px;
 }
 
-QScrollBar::add-page,
-QScrollBar::sub-page {
-    background: transparent;
-}
+
+/* Remove scrollbar arrows */
 
 QScrollBar::add-line,
 QScrollBar::sub-line {
     width: 0px;
     height: 0px;
     border: none;
-    background: transparent;
 }
 
-QScrollBar::handle:disabled {
+
+/* Remove page background */
+
+QScrollBar::add-page,
+QScrollBar::sub-page {
     background: transparent;
 }
 
@@ -770,3 +796,4 @@ QTabWidget::pane {
     border: 1px solid #D5D3D1;
     border-radius: 5px;
 }
+
