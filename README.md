@@ -19,20 +19,22 @@ To install the default theme in Linux, you can follow one of these two methods:
   export QT_STYLE_OVERRIDE=Adwaita-Dark
   ```
 
-## Default theme
 
-![](Screenshot/Default.png)
 
 ## Light theme
 
-![](Screenshot/Light.png)
+![](Screenshot/Settings.png)
+
+![](Screenshot/Welcome.png)
+
+![](Screenshot/Search.png)
 
 ## Dark theme
 
+![](Screenshot/Paramètres.png)
+
 ![](Screenshot/Bienvenue.png)
 
-![](Screenshot/Dark.png)
-
-![](Screenshot/Préférences.png)
+![](Screenshot/Articles.png)
 
 
